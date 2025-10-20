@@ -1,0 +1,245 @@
+# FAQ Completo - Medipreço
+
+## O que é a Medipreço
+A Medipreço existe para democratizar o acesso à saúde e bem-estar, oferecendo soluções inovadoras e tecnológicas, sempre com as pessoas no centro de tudo o que fazemos. Nossa missão é economizar tempo e dinheiro no cuidado com a saúde, permitindo que as pessoas vivam mais e melhor ao lado de quem mais amam. Até 2030, nosso objetivo é gerar mais de R$ 100 milhões em economia para os brasileiros na compra de medicamentos. Somos uma solução digital de plano de medicamentos B2B2C, que possibilita a compra de medicamentos e produtos de saúde de forma prática e acessível. Com o benefício Medipreço, você pode adquirir seus medicamentos através do plano medicamento contratado, sem desembolsar nada do próprio bolso. E mesmo que sua empresa não tenha aderido ao plano, você ainda pode aproveitar descontos de até 75% em medicamentos diretamente pelo nosso app. Com a Medipreço, você pode realizar compras pelo app ou em qualquer farmácia física do Brasil, tornando o cuidado com sua saúde mais acessível, prático e econômico.
+Tags: sobre, medipreço, missão, visão, economia, benefício, empresa
+
+## Sobre a Medipreço e benefícios
+A Medipreço existe pra democratizar o acesso à saúde. A gente oferece subsídio de medicamentos pras empresas darem pros colaboradores. Também tem descontos de até 75% pra qualquer pessoa pelo app. Trabalha com farmácias parceiras em todo Brasil e tem lockers (armários inteligentes) pra retirada 24h. A gente facilita o acesso à saúde com tecnologia, praticidade e economia.
+Tags: sobre, medipreço, subsídio, descontos, farmácias, lockers, benefícios
+
+## Planos Medipreço disponíveis
+A Medipreço oferece 4 planos principais: Medi 45 que oferece descontos direto na farmácia, Medi 90 com saldo mensal para medicamentos, Medi 180 que inclui acesso à telemedicina 24/7, e Medi 360 que é um clube de descontos em saúde, bem-estar e entretenimento. Cada plano é pensado pra atender diferentes necessidades de cuidado com a saúde.
+Tags: planos, medi 45, medi 90, medi 180, medi 360, telemedicina, clube
+
+## Cobertura e onde atua a Medipreço
+A Medipreço tem cobertura nacional em todo o Brasil. Você pode usar sua carteira digital online ou offline. Os usuários podem comprar medicamentos online pelo aplicativo ou em qualquer farmácia física do Brasil utilizando seu subsídio. A gente trabalha com farmácias parceiras espalhadas por todo o país, garantindo que você tenha acesso aos seus medicamentos onde estiver.
+Tags: cobertura, nacional, carteira digital, online, offline, brasil, farmácias
+
+## Como pesquisar produtos no aplicativo
+Logo na tela inicial do aplicativo, há uma barra de busca, onde você pode pesquisar o que deseja. Na parte inferior da tela do app, também é possível encontrar a opção de busca, retratada por uma lupa, que possui a mesma funcionalidade. Além disso, você pode acessar através do botão Comprar localizado no meio do app.
+Tags: busca, pesquisa, app, produtos, lupa, comprar
+
+## Pesquisa por código de barras
+Sim! Esta opção se encontra ao lado direito da barra de busca na tela de início no aplicativo, selecione a opção no desenho de Código de Barras e direcione a câmera do telefone para o código de barras do produto que deseja buscar no app, assim, o produto irá aparecer para que você realize sua compra caso tenhamos ele em nosso estoque.
+Tags: código de barras, scanner, câmera, busca, estoque
+
+## Como fazer um pedido pelo app
+1. Clique na barra de pesquisa e digite o produto que deseja; 2. Selecione o produto e clique em "adicionar ao carrinho"; 3. Depois de escolher todos os produtos, verifique o resumo do pedido no carrinho; 4. Selecione o endereço e a opção de entrega e clique em "Escolher forma de pagamento"; 5. Selecione a forma de pagamento que desejar (PIX, cartão de crédito ou desconto em folha); 6. Por fim, clique em "Fazer pedido". Para utilizar o saldo de subsídio no seu pedido no app, você precisa anexar uma receita válida da medicação, de acordo com as normas da ANVISA, e apontar para quem é aquela medicação (você ou algum dos seus familiares).
+Tags: pedido, compra, carrinho, passo a passo, app
+
+## Produto não encontrado no app
+Caso você não encontre o produto ou marca que está buscando é possível fazer uma indicação para o setor responsável. Esta área fica abaixo da barra de busca do aplicativo, onde está escrito: "Não encontrou seu produto? Informe Aqui". Caso o medicamento esteja indisponível no momento, você pode clicar na opção "Avise-me", para que assim, seja adicionado o quanto antes para compra.
+Tags: produto não encontrado, indicação, avise-me, sugestão, indisponível
+
+## Como ativar cupom na compra
+Assim que todos os seus itens estiverem no seu carrinho, caso você tenha um cupom ativo, a opção de colocá-lo na compra ficará visível no momento da escolha da forma de pagamento. Assim é só escolher seu cupom antes de finalizar o pagamento e aproveitar o desconto!
+Tags: cupom, desconto, ativação, carrinho, voucher
+
+## Como verificar cupons disponíveis
+1. Faça login na sua conta; 2. Clique no ícone de login no canto superior direito; 3. Desça a tela até "Cupons" e lá você poderá verificar os cupons ativos e inativos.
+Tags: cupons, verificar, ativos, inativos, app
+
+## Prazo de entrega
+O prazo de entrega pode variar de acordo com a região. Trabalhamos com várias modalidades de entrega, sendo elas: entrega expressa, entrega em 24 horas, 48 horas, entre outras. Antes de finalizar o pedido, você consegue verificar os prazos e a variação de valor para cada entrega no próprio carrinho, antes da finalização da compra.
+Tags: prazo, entrega, modalidade, express, 24h, 48h
+
+## Agendar horário exato de entrega
+Infelizmente, não é possível agendar o horário exato da entrega do pedido pois nosso setor responsável possui rotas pré definidas baseadas nos endereços dos pedidos a serem entregues no dia determinado. Assim, conseguimos calcular somente o dia da entrega ou, para algumas regiões, um turno para entrega. Para pedidos em locker, é possível que as entregas sejam realizadas até o fechamento da empresa e, caso sejam em endereço, as entregas podem ser realizadas até um certo limite de horário apresentado no app antes da finalização da compra.
+Tags: horário, agendamento, rotas, turno, entrega
+
+## Repetir uma compra
+No aplicativo, ao selecionar a opção "Pedidos" na parte inferior da tela, esta opção irá aparecer pedidos "Em andamento" e ao lado "Finalizados", assim, ao clicar e entrar em algum pedido já finalizado, você poderá visualizar a opção "Pedir de Novo" ao final da tela. Também é possível pedir novamente através da tela inicial do app. Para compras recorrentes, utilize a funcionalidade de compra agendada.
+Tags: repetir, pedir de novo, histórico, recorrente, compra agendada
+
+## Itens indisponíveis após compra
+Quando há um item do seu pedido que não está disponível em nosso estoque, iremos abrir uma negociação pelo aplicativo. Com isso, poderemos sugerir ou excluir itens do seu pedido, para que possamos dar continuidade com sua compra. Atenção: A depender da alteração e do tempo de aceite, o prazo de entrega pode sofrer alterações.
+Tags: indisponível, negociação, estoque, alteração, falta
+
+## Como acompanhar pedido
+Na tela inicial do aplicativo, na parte inferior, você pode clicar em "Pedidos" e conferir todos os pedidos em andamento, lá você pode acompanhar o status do seu pedido, do momento da compra até a entrega.
+Tags: acompanhar, status, pedido, rastreamento, tracking
+
+## Termolábil via Correios
+Não é possível realizar a compra de um termolábil para ser entregue via Correios, uma vez que, todos os medicamentos termolábeis necessitam de refrigeração. E, mesmo com a embalagem adequada, que seria a caixa de isopor com uma barra de gelo, não é possível garantir que o medicamento ficará refrigerado por todo o processo de envio dos Correios, uma vez que se refere a um método de transporte terceiro.
+Tags: termolábil, refrigerado, correios, restrição, medicamento
+
+## Comprar remédios controlados
+Pode sim! Antes de finalizar o seu pedido, no carrinho abaixo do valor total da compra, clique dentro da seção "Receita(s)" em "Arquivo(s)". Na tela seguinte, na seção "Adicionar receita" escolha se será um arquivo digital ou físico e clique em "Anexar arquivo(s)", tire uma foto ou faça o upload da sua receita em PDF e preencha os dados solicitados. Quando o pedido for entregue, caso seja uma receita fisíca, precisamos realizar a coleta da receita. Se escolheu entregar em algum endereço, é só entregar a receita para o entregador. Se a entrega for no armário inteligente, basta depositar a receita depois de realizar o pedido pelo app. Atenção: O recolhimento de receitas físicas possui limitação do raio de entrega. Também é possível subir sua receita em "Receitas" na parte inferior do aplicativo e selecionar a forma de compra, sendo na farmácia física ou digitalmente.
+Tags: controlado, receita, tarja preta, anexar, compra
+
+## O que é receita digital
+A receita digital é uma prescrição médica emitida em formato eletrônico, que substitui a tradicional receita em papel. Este tipo de receita é validado por meio de tecnologias digitais e pode ser utilizada em farmácias para a aquisição de medicamentos. Nela precisam estar informações como: Nome do paciente, endereço, nome do médico, CRM, além da assinatura digital e o QR Code. Normalmente emitida no formato PDF e enviada para o paciente por algum canal digital (Whatsapp, E-mail, SMS, etc.).
+Tags: receita digital, eletrônica, qrcode, assinatura, pdf
+
+## Cadastrar endereço para entrega
+1. Selecione a seta ao lado da foto do perfil, na parte superior da tela à esquerda; 2. Vá até a lupa para inserir um novo endereço; 3. Pesquise por meio do CEP ou utilize sua localização atual; 4. Preencha os dados solicitados e salve!
+Tags: cadastro, endereço, novo, cep, localização
+
+## Como alterar um endereço
+1. Selecione a seta ao lado da foto do perfil, na parte superior da tela à esquerda; 2. Pesquise e selecione o endereço para troca; 3. Clique nos 3 pontinhos e selecione "Editar"; 4. Confirme a localização correta; 5. Preencha os dados do endereço; 6. Salve e pronto!
+Tags: alterar, endereço, editar, modificar, atualizar
+
+## Diferença entre Locker e Delivery
+O Locker é o nosso armário inteligente, localizado normalmente dentro da empresa contratante, onde você pode receber seu pedido com comodidade e facilidade, sem pagar nada pelo frete! Delivery são as entregas realizadas no endereço, fora do nosso armário inteligente, onde cobramos uma pequena taxa para a realização da entrega.
+Tags: locker, delivery, diferença, frete, armário
+
+## Como retirar pedido no Locker
+Para retirar sua encomenda do armário, vá até a aba de pedidos em seu aplicativo e selecione o pedido desejado. Assim, vá até o armário e escaneie o QR code fornecido no aplicativo ou digite o código de retirada para abrir a porta e retirar sua encomenda.
+Tags: locker, retirada, qrcode, código, armário
+
+## Como funciona a compra agendada
+Caso tenha produtos que precise todo mês, esta opção irá trazer facilidade para lembrar de ter seus itens na data desejada. 1. Depois de montar seu carrinho, selecione a opção "Compra Agendada" e defina a melhor data para você; 2. O pedido será criado e entregue normalmente e será criado um agendamento para os próximos meses; 3. A qualquer momento o agendamento pode ser cancelado entrando na página inicial do app. No App Medipreço, na tela principal, terá um menu com a opção de "Compra agendada" onde você poderá acompanhá-los.
+Tags: compra agendada, recorrente, mensal, assinatura, automático
+
+## Como cancelar uma compra
+A opção de cancelamento de compra só é possível quando o seu pedido ainda não foi confirmado. Na aba de "Pedidos" você encontra a opção de cancelar. Caso seu pedido já tenha sido confirmado e pago, é só entrar em contato com o nosso número do suporte e daremos continuidade no cancelamento pelo sistema.
+Tags: cancelamento, cancelar, pedido, suporte, desfazer
+
+## Aceitar medicamento equivalente
+Ao marcar essa opção no momento da realização do pedido, você autoriza o envio de medicamentos equivalente, genérico, referência ou similar em caso de indisponibilidade do produto sem necessidade de contato prévio.
+Tags: equivalente, genérico, similar, referência, substituição
+
+## Parcelar compra
+Pode sim! O valor mínimo da sua compra para parcelamento deve ser de R$10,00, uma vez que a primeira parcela precisa ser de, no mínimo, 5,00. O parcelamento só poderá ser realizado por meio do cartão de crédito e assim é possível parcelar em até 12 vezes com juros!
+Tags: parcelamento, parcelas, cartão, 12x, juros
+
+## Formas de pagamento disponíveis
+Você pode pagar com Pix, cartão de crédito, utilizando desconto em folha ou seu saldo de subsídio (plano medicamento), caso contratado pela sua empresa, de acordo com as regras estipuladas para utilização do seu subsídio.
+Tags: pagamento, formas, pix, cartão, desconto folha, subsídio
+
+## Como pagar com Pix no app
+Para pagar com Pix no aplicativo da Medipreço, siga estes passos: No fluxo de pagamento do carrinho, selecione a opção "Pagar com Pix". Após finalizar o pedido, o código Pix (copia e cola) será gerado na tela. Copie o código Pix e acesse o aplicativo do seu banco. Na seção de pagamento Pix, cole o código e confirme a transação. Importante: Certifique-se de ter uma chave Pix cadastrada no banco de sua preferência. Somente após a confirmação do pagamento, o pedido será processado e finalizado com sucesso.
+Tags: pix, pagamento, código, banco, chave pix
+
+## Estorno via Pix
+O estorno de pedidos pagos com Pix é realizado de forma simples e automática. Assim que o pedido é cancelado, o valor é devolvido diretamente para a conta bancária de onde foi feito o pagamento, utilizando o mesmo método (Pix). Importante: O prazo para que o valor apareça na sua conta pode variar de acordo com o banco, mas geralmente ocorre em até 1 dia útil.
+Tags: estorno, pix, devolução, reembolso, 1 dia útil
+
+## Estorno via cartão de crédito
+O estorno de compras pagas com cartão de crédito é realizado diretamente na fatura do cartão utilizado na compra. O prazo para que o valor seja devolvido pode variar entre 3 e 90 dias úteis, dependendo da bandeira do cartão e das políticas da administradora do cartão de crédito. Importante: O valor estornado poderá aparecer na fatura atual ou na próxima, conforme o fechamento da sua fatura.
+Tags: estorno, cartão, crédito, fatura, bandeira, 90 dias
+
+## Como funciona o subsídio plano medicamento
+O subsídio oferecido pela Medipreço funciona como um saldo mensal disponibilizado pela empresa para cobrir, total ou parcialmente, o valor das medicações compradas para você ou seus familiares. Como utilizar o subsídio: Receita médica válida - Para utilizar o subsídio, é necessário apresentar uma receita médica válida, conforme as normas da ANVISA. Compras no aplicativo - O saldo pode ser usado diretamente no app da Medipreço. Compras em farmácias físicas - Você pode comprar em qualquer farmácia do Brasil utilizando o pagamento via PIX da Medipreço. Solicitação de reembolso - Caso prefira, você pode realizar a compra e solicitar o reembolso posteriormente, anexando a nota fiscal e a receita médica válida. Importante: O valor do subsídio é definido pela empresa contratante e tem um limite mensal.
+Tags: subsídio, plano medicamento, benefício, empresa, mensal
+
+## Como utilizar o subsídio
+Você pode utilizar o seu subsídio de três maneiras simples: Pelo aplicativo da Medipreço - Realize a compra diretamente no app utilizando o saldo do seu subsídio. Em farmácias físicas - Compre em qualquer farmácia do Brasil utilizando o pagamento via PIX da Medipreço. Solicitando reembolso - Pague com seus próprios recursos na farmácia e, em seguida, solicite o reembolso pelo app da Medipreço. É necessário anexar a nota fiscal e uma receita médica válida. Importante: Sempre verifique o saldo disponível no seu plano antes de realizar a compra. As formas de uso podem variar de acordo com o plano contratado por sua empresa.
+Tags: subsídio, usar, app, farmácia, reembolso
+
+## Usar subsídio pelo app
+Para utilizar o seu subsídio no aplicativo da Medipreço, siga os passos abaixo: 1. Pesquise os medicamentos - Utilize o app para buscar os medicamentos desejados e verifique se possuem a etiqueta "Subsidiado", além do percentual de cobertura disponível. 2. Verifique o valor final - O aplicativo calcula automaticamente o valor final a ser pago, que pode até ser 100% gratuito, dependendo do saldo disponível e da cobertura do seu plano. 3. Adicione ao carrinho - Selecione os medicamentos, adicione-os ao carrinho e avance para o pagamento. 4. Anexe a receita médica - É necessário anexar uma receita válida correspondente aos medicamentos selecionados. 5. Finalize o pedido - Confirme as informações e conclua a compra. Dica: Acompanhe seu saldo diretamente no app para gerenciar melhor o uso do seu subsídio.
+Tags: subsídio, app, etiqueta, subsidiado, receita
+
+## Usar subsídio em farmácia física
+Para utilizar o subsídio da Medipreço em farmácias físicas, siga os passos abaixo: 1. Acesse o app da Medipreço - Na tela inicial, clique em "Pagar com PIX" abaixo da opção "Minha Carteira". 2. Envie a receita médica - Anexe a receita válida pelo app e aguarde a validação. 3. Confirme os medicamentos - Verifique os itens validados e o saldo disponível. 4. Realize a compra - Dirija-se a qualquer farmácia, apresente o PIX gerado pelo app e finalize o pagamento. 5. Envie o comprovante - Após a compra, anexe o cupom ou a nota fiscal no próprio aplicativo para finalizar o processo. Importante: Certifique-se de ter saldo disponível e de seguir as orientações para a validação da receita.
+Tags: subsídio, farmácia física, pix, medipay, receita
+
+## Usar subsídio via reembolso
+Para solicitar o reembolso do valor gasto, siga estes passos no aplicativo da Medipreço: 1. Acesse a opção "Pedir Reembolso" - Na tela inicial, clique na opção logo abaixo de "Minha Carteira". 2. Informe o beneficiário - Selecione o nome da pessoa indicada na receita médica. 3. Anexe os documentos necessários - Receita médica válida (em nome do beneficiário) e Nota fiscal da compra. 4. Preencha seus dados bancários - Insira as informações da conta para recebimento do reembolso. Pronto! Após o envio, o time da Medipreço verificará as informações. Caso os documentos estejam corretos, o reembolso será realizado em até 3 dias úteis. Importante: A receita médica deve ser válida, estar no nome indicado no pedido de reembolso e seguir todas as normas da ANVISA.
+Tags: subsídio, reembolso, nota fiscal, receita, dados bancários
+
+## O que são medicamentos manipulados
+Medicamentos manipulados são fórmulas personalizadas preparadas em farmácias de manipulação, conforme as necessidades específicas de cada paciente, definidas pelo médico. Eles são feitos sob medida com base em uma receita médica e podem ser indicados para diversas finalidades, incluindo: Tratamentos específicos para diferentes especialidades médicas; Cosméticos com composições personalizadas; Suplementos e vitaminas formulados de acordo com a dosagem necessária. Vantagem: Esses medicamentos permitem ajustar a dose, os componentes e a forma de apresentação (cápsulas, cremes, líquidos, etc.), proporcionando um tratamento mais direcionado e eficaz.
+Tags: manipulado, personalizado, fórmula, farmácia, customizado
+
+## Como comprar manipulados no app
+Para comprar medicamentos manipulados pelo aplicativo, siga estes passos: 1. Acesse o aplicativo - Realize seu login inserindo seu CPF e senha. 2. Vá até "Medi Manipulados" - Na página inicial, clique na opção "Medi Manipulados". 3. Anexe a receita médica - Clique em "Anexar receita", Preencha todas as informações solicitadas e Envie a receita clicando em "Enviar". 4. Aguarde a análise - A receita será enviada para nossa equipe. Em alguns dias, você receberá o orçamento diretamente no aplicativo. 5. Aprove o pedido - Após a aprovação do orçamento, o pedido será processado e enviado para entrega. Importante: Certifique-se de que a receita esteja legível e válida para agilizar o processo.
+Tags: manipulado, compra, orçamento, receita, medi manipulados
+
+## Adquirir Petlove pela Medipreço
+A Medipreço oferece 10% de desconto na contratação do benefício de saúde Petlove. Siga os passos abaixo para contratar: 1. Acesse o app - Faça login com seu e-mail e senha. 2. Clique em "MediPet" - Na tela inicial, selecione a opção "MediPet". 3. Escolha o serviço Petlove Saúde. 4. Selecione o plano desejado e finalize a contratação - Vá até o "Carrinho" na parte inferior da tela, escolha a forma de pagamento e conclua a contratação. Você receberá no e-mail os próximos passos para agendar a microchipagem e assinatura do contrato para ativação efetiva do plano.
+Tags: petlove, pet, contratação, desconto, medipet
+
+## Próximos passos Petlove
+1. Realizar a contratação diretamente pelo aplicativo da Medipreço; 2. Após a assinatura, em até 48h iremos entrar em contato via e-mail com um formulaŕio e instruções de acesso; 3. Efetue a microchipagem do seu animal de estimação; 4. Seu pet está protegido! Observação: A Medipreço auxilia você na contratação dos serviços Petlove e outros atos relacionados, não tendo a Medipreço qualquer responsabilidade quanto aos serviços prestados, após a contratação.
+Tags: petlove, ativação, microchipagem, processo, pet
+
+## Política de troca e devolução
+A política de troca e devolução da Medipreço segue o Código de Defesa do Consumidor (Lei 8.078/90). O consumidor tem o direito de solicitar a troca ou devolução do produto em até 7 dias corridos a partir do recebimento da mercadoria. O pedido deve ser realizado diretamente pelos canais de atendimento da Medipreço. Importante: O produto deve estar em sua embalagem original, sem sinais de uso e acompanhado da nota fiscal.
+Tags: troca, devolução, cdc, prazo, 7 dias, política
+
+## Quando não aceita devolução
+A devolução não será aceita nos seguintes casos: Produtos fora do prazo de 7 dias - Solicitações feitas após o prazo de 7 dias corridos do recebimento. Produtos violados ou usados - Itens com sinais de uso, embalagens abertas ou ausência de acessórios que os acompanham. Desvios de qualidade - Produtos que apresentam qualquer alteração que não tenha relação com a logística da Medipreço. Situações específicas: Medicamentos controlados - De acordo com o artigo 44 da Portaria SVS/MS 344/98 e o artigo 90 da Portaria SVS/MS 6/99, em caso de interrupção do tratamento, o consumidor deve encaminhar o medicamento controlado à Vigilância Sanitária da sua região. Medicamentos refrigerados (termolábeis) - Esses medicamentos só podem ser devolvidos no ato do recebimento. Devoluções posteriores não são aceitas, pois exigem acondicionamento específico que apenas a logística de transporte da Medipreço pode assegurar.
+Tags: devolução, recusa, restrições, controlado, termolábil
+
+## Limitação receita física
+Sim, existem limitações para compras com receita física: Em alguns endereços, não conseguimos atender pedidos com receitas físicas (em papel) devido a restrições logísticas. Nesse caso, você pode: 1. Selecionar outro endereço que permita o uso da receita física; ou 2. Utilizar uma receita digital com QR Code e assinatura válida, que pode ser anexada diretamente no aplicativo. Dica: Verifique se sua receita atende aos requisitos e está legível para evitar problemas no processo de compra.
+Tags: receita física, limitação, logística, digital, restrição
+
+## Motivos de recusa de receita
+O motivo da recusa da sua receita pode ser verificado diretamente no aplicativo da Medipreço. Siga os passos abaixo: Acesse a aba "Pedidos" no aplicativo. Selecione o pedido que está na seção "Em andamento". Clique em "Detalhes do pedido" para visualizar o motivo da recusa. Importante: Certifique-se de que a receita está legível, válida, em nome do paciente correto e atende às exigências da ANVISA.
+Tags: receita, recusa, motivo, validação, problema
+
+## Por que subsídio foi invalidado
+O motivo da invalidação pode ser visto diretamente no seu e-mail ou aplicativo. Lá estará a explicação da recusa.
+Tags: subsídio, invalidação, motivo, recusa, problema
+
+## Assinatura não reconhecível
+As receitas digitais precisam ser assinadas eletronicamente com uma assinatura válida. Para verificar a autenticidade, siga estas instruções: Acesse o site validador recomendado pela ANVISA: https://validar.iti.gov.br/. Faça o upload do arquivo da receita digital no site para verificar se a assinatura é válida. Motivos comuns para a recusa: A receita não está assinada eletronicamente. A assinatura está corrompida ou não pode ser lida pelo sistema. Solução: Entre em contato com o médico ou a clínica responsável e solicite uma nova receita digital, garantindo que ela tenha uma assinatura eletrônica válida e legível. Só então será possível realizar a validação no site indicado.
+Tags: assinatura, digital, validação, iti, certificado
+
+## Validade de receitas
+A validade das receitas varia conforme o tipo de medicamento. Confira os prazos abaixo: Receitas de uso contínuo: Validade de 180 dias corridos a partir da data de emissão. Receitas de anticoncepcionais: Validade de 1 ano a partir da data de emissão. Receitas de antibióticos: Validade de 10 dias corridos após a data de emissão. Receitas de medicamentos controlados: Validade de 30 dias corridos a partir da emissão. Solução: Caso sua receita esteja fora do prazo de validade, entre em contato com o seu médico para a emissão de uma nova receita válida.
+Tags: receita, validade, prazo, tipos, vencimento
+
+## Usar subsídio e desconto em folha juntos
+Sim, é possível! Para utilizar o subsídio e pagar com desconto em folha, siga os passos abaixo: 1. Monte o carrinho - Selecione os medicamentos desejados que possuem o subsídio ativo. 2. Escolha a forma de pagamento - Na finalização da compra, selecione a opção "Desconto em folha". Importante: Essa forma de pagamento está disponível exclusivamente para compras de medicamentos.
+Tags: subsídio, desconto folha, combinação, medicamentos, pagamento
+
+## Como escolher forma de pagamento
+Durante a finalização do pedido no aplicativo, siga os passos abaixo para escolher a forma de pagamento: 1. Selecione os itens desejados e adicione-os ao carrinho. 2. Escolha o local de entrega do pedido. 3. Na próxima etapa (segunda página), selecione a forma de pagamento disponível: PIX, Cartão de crédito ou Desconto em folha (opção habilitada conforme a política da sua empresa). Importante: A disponibilidade das formas de pagamento pode variar de acordo com o contrato da empresa com a Medipreço.
+Tags: pagamento, escolher, forma, carrinho, checkout
+
+## Sem receita de todos os itens
+Para utilizar o subsídio, é obrigatório apresentar a receita médica válida para os medicamentos selecionados. Caso você não tenha a receita de todos os produtos, siga os passos abaixo: No carrinho, marque o subsídio apenas para os medicamentos que possuem receita. Para os itens sem receita, não selecione o subsídio. Finalize a compra normalmente, pagando o valor integral dos produtos sem subsídio. Importante: Sem a receita médica, o subsídio não pode ser aplicado, mas você ainda pode adquirir os itens normalmente no aplicativo.
+Tags: receita, subsídio, parcial, obrigatório, itens
+
+## Visualizar número do pedido
+Para encontrar o número do seu pedido, siga os passos abaixo: Acesse a aba "Pedidos" no aplicativo (localizada no canto inferior direito da tela). Localize os pedidos em andamento. O número do pedido estará exibido ao lado do símbolo "#".
+Tags: número, pedido, identificação, localizar, app
+
+## Ver comprovante de compra
+Para acessar o comprovante de compra, siga os passos abaixo: 1. Abra o aplicativo da Medipreço. 2. Acesse a aba "Pedidos" na parte inferior da tela. 3. Selecione a seção "Finalizados". 4. Encontre o pedido desejado e clique em "Detalhes do pedido". 5. Role a tela para baixo e clique na opção "Comprovante do pedido".
+Tags: comprovante, nota fiscal, pedido, documento, visualizar
+
+## Valor mínimo para parcelamento
+O valor mínimo da compra para parcelamento é de R$ 10, sendo que cada parcela deve ter o valor mínimo de R$ 5.
+Tags: parcelamento, valor mínimo, r$10, parcela, r$5
+
+## Parcelar com desconto em folha
+Não, o parcelamento só está disponível para pagamentos realizados com cartão de crédito.
+Tags: parcelamento, desconto folha, restrição, cartão, limitação
+
+## Cancelar plano Petlove
+Para cancelar o plano Petlove, siga os passos abaixo: 1. Acesse o aplicativo e vá até a tela inicial. 2. Clique na opção "MediPet". 3. Selecione "Planos Ativos". 4. Localize o plano e clique para realizar o cancelamento.
+Tags: petlove, cancelamento, medipet, plano, desistir
+
+## Receita digital precisa ser retida
+Não, a receita digital não precisa ser retida. Como ela possui QR Code e assinatura digital, sua validação é feita diretamente no sistema. Não há necessidade de impressão ou entrega ao entregador no momento da entrega ou retirada no locker.
+Tags: receita digital, retenção, qrcode, validação, certificado
+
+## Onde vejo parcelamento no app
+No carrinho, após selecionar a forma de pagamento por cartão de crédito, a opção de parcelamento aparecerá logo abaixo. Importante: O valor mínimo para parcelamento é de R$ 10.
+Tags: parcelamento, visualizar, carrinho, cartão, app
+
+## Código de retirada do Locker
+Para localizar o código de retirada e o QR Code no app da Medipreço, siga os passos: 1. Abra o aplicativo e clique em "Pedidos" na parte inferior da tela. 2. Selecione o pedido desejado. 3. O código de retirada e o QR Code estarão disponíveis nessa página. Basta apresentar o QR Code no locker para realizar a retirada.
+Tags: código, qrcode, locker, retirada, localizar
+
+## Aceitar negociação do pedido
+Para aceitar alterações no seu pedido, siga os passos: 1. Acesse o aplicativo e vá até a aba "Pedidos" (canto inferior direito). 2. Localize o pedido em andamento que está em modificação e clique em "Acompanhar". 3. Verifique as alterações e observações feitas no pedido. 4. Caso concorde, clique em "Aceitar" e role até o final da página para confirmar a alteração.
+Tags: negociação, alteração, aceitar, modificação, aprovação
+
+## Dependentes podem usar Locker
+Não, apenas titulares conseguem selecionar o armário locker como opção de entrega. Dependentes não têm essa funcionalidade habilitada.
+Tags: dependente, locker, titular, restrição, acesso
+
+## Comprar para dependentes não cadastrados
+Não é possível utilizar o subsídio para dependentes que não estão cadastrados no sistema. Para incluí-los, é necessário verificar a possibilidade com o RH da sua empresa. Alternativa: Caso queira comprar para terceiros (não cadastrados como dependentes), você ainda pode realizar a compra pelo aplicativo, mas sem utilizar o subsídio.
+Tags: dependente, cadastro, subsídio, rh, não cadastrado
+
+## Alterar forma de pagamento
+Com o pedido já feito, não é possível fazer a alteração. Apenas em casos que o seu pagamento escolhido passe por um problema no pagamento ou esteja aguardando pagamento do pix. Assim, no próprio aplicativo terá a opção de troca.
+Tags: pagamento, alteração, troca, pix, mudança

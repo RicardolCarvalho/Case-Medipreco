@@ -1,0 +1,557 @@
+# Conhecimento Interno - Medipreço
+
+## 1. PEDIDOS E ATRASOS
+
+## Pedido não chegou no prazo
+Verifico com o parceiro responsável e solicito um novo prazo. Informo o cliente assim que tiver retorno. Se necessário, ofereço cupom de frete grátis como compensação.
+Tags: atraso, pedido, prazo, compensação, procedimento
+
+## Pedido atrasado pelos Correios
+Consultar o código de rastreio no portal. Se não estiver disponível, solicitar ao parceiro. Caso o prazo não apareça, pedir abertura de chamado nos Correios.
+Tags: correios, atraso, rastreio, chamado, logística
+
+## Quando gerar cupom de frete grátis
+Sempre que o atraso for confirmado e o cliente entrar em contato. Patrocinador = parceiro responsável pelo pedido.
+Tags: cupom, frete grátis, atraso, compensação, patrocinador
+
+## Horários de entrega por transportadora
+Varia por parceiro. Ex.: Mevo até 23h; outros parceiros entre 19h e 21h.
+Tags: entrega, horário, transportadora, parceiro, prazo
+
+## Pedido atrasado por transportadora
+Identificar o parceiro no portal, pedir novo prazo via WhatsApp. Se não houver resposta, escalar para plano B (ex.: compra externa autorizada).
+Tags: atraso, transportadora, whatsapp, plano b, escalação
+
+## Consultar modalidades e prazos de entrega
+Solicitar CEP do cliente → verificar planilha de parceiros para saber qual parceiro atende esse CEP → consultar configurações no portal na visão distribuidor (configurações > horários/entregas > engrenagem > CEP).
+Tags: modalidade, prazo, entrega, cep, parceiro
+
+## Cidades com entrega no mesmo dia
+Brasília, São Paulo, Goiânia, Juiz de Fora, Belo Horizonte, Poços de Caldas, Itaúna, Votorantim, Contagem, Fortaleza, Porto Alegre, Timóteo, Resende, João Monlevade, Carbonita, Feira de Santana, Santos Drumont, Catalão, Horizontina, Três de Maio, Indaiatuba, Montenegro, Barra Mansa e Volta Redonda.
+Tags: entrega, mesmo dia, express, cidades, cobertura
+
+## Solicitar rota pela Lalamove
+Parceiro envia número do pedido. Acessar Lalamove (login Medipreço). "Fazer pedido" → inserir endereço do parceiro e do cliente. Selecionar modalidade (ex.: Lalago – moto). Se houver cupom, aplicar. Registrar entrega na planilha master.
+Tags: lalamove, rota, entrega, logística, moto
+
+## Lalamove sem saldo
+Avisar imediatamente ao supervisor do time para providências.
+Tags: lalamove, saldo, supervisor, emergência, problema
+
+## Quando acionar compra por fora
+Atraso do pedido > 2 dias. Mais de 3 contatos do cliente. Pedido sem itens controlados. Cliente detrator ou ameaça Reclame Aqui.
+Tags: compra externa, ifood, emergência, detrator, plano b
+
+## Como proceder na compra por fora
+Verificar itens no iFood com endereço do cliente. Conferir valores próximos aos do app. Se houver diferença, consultar Head de CX. Confirmar compra e avisar OL para não entregar. Registrar valores na planilha. Finalizar pedido no portal após entrega.
+Tags: compra externa, ifood, procedimento, valores, planilha
+
+## Realizar encomenda com parceiro
+Perguntar quantidade desejada ao cliente. Confirmar prazo e valor com o parceiro. Informar cliente → se aceitar, encomendar. Aguardar parceiro dar entrada em estoque. Retornar cliente com link do item após integração.
+Tags: encomenda, parceiro, estoque, procedimento, produto
+
+## Alterar CEP de entrega no portal
+Portal → visão distribuidor → configurações > horários/entregas. Ações > engrenagem > configuração de CEPs. Alterar manualmente (lápis) ou em massa (baixar planilha, editar, subir novamente).
+Tags: cep, configuração, portal, distribuidor, entrega
+
+## 2. ESTORNO E PAGAMENTOS
+
+## Estorno por PIX de pedido no app
+Confirmar que pagamento foi via PIX. No portal: abrir pedido > Cancelar Pedido > Motivo > Estorno. Estorno é automático. Prazo: até 3 dias úteis.
+Tags: estorno, pix, cancelamento, automático, reembolso
+
+## Estorno por cartão de crédito
+Cancelar pedido no portal. Estorno processado em até 1h pela adquirente. Valor pode cair em até 90 dias dependendo da bandeira.
+Tags: estorno, cartão, crédito, bandeira, reembolso
+
+## Estorno em desconto em folha
+O valor volta automaticamente à carteira digital em caso de cancelamento. Lembrando que só é feito o débito do desconto em folha se o pedido for finalizado, se ele tiver sido apenas confirmado, o débito ainda não foi realizado.
+Tags: estorno, desconto folha, carteira digital, automático, débito
+
+## Cliente relata pagamento duplicado
+Solicitar print das cobranças, encaminhar a financeiro/Head de CX junto ao número do pedido + ID IUGU do parceiro, que pode ser encontrado na parte de administração > parceiros no portal. Após verificação da duplicidade, realizar o estorno via IUGU e enviar comprovante do estorno ao cliente.
+Tags: pagamento duplicado, iugu, estorno, financeiro, comprovante
+
+## Estorno parcial por PIX
+Confirmar dados do cliente (nome, chave PIX e agência). Preencher planilha de estorno PIX → Repasses financeiros. Marcar responsáveis no comentário do estorno. Prazo: até 3 dias úteis.
+Tags: estorno parcial, pix, planilha, repasses, procedimento
+
+## Estorno da taxa de entrega
+Pedir desculpas ao cliente. Confirmar com a OL prazo de entrega se aplicável. Gerar voucher no valor da taxa. Caso não tenha taxa, gerar voucher N1. Informar o cliente e pedir desculpas novamente.
+Tags: taxa entrega, voucher, estorno, compensação, n1
+
+## Criar voucher cupom no portal
+Portal → Marketing → Cupons → "Nova Campanha". Preencher tipo (pós-fixado), modalidade (venda), nome/título, patrocinador, valor, orçamento e data (se necessário). Salvar. Adicionar cupom ao cliente pelo e-mail.
+Tags: voucher, cupom, marketing, portal, campanha
+
+## 3. SUBSÍDIO E REEMBOLSO
+
+## Regras de validade de receita
+Antibióticos: 10 dias. Antidepressivos/ansiolíticos/anticonvulsivantes: 30 dias. Uso contínuo (não controlado): 180 dias. Anticoncepcional: 1 ano.
+Tags: receita, validade, prazo, anvisa, tipos
+
+## Como solicitar reembolso
+Comprar na farmácia e guardar NF. No app, na tela inicial: "Pedir reembolso". Anexar receita, NF, documento e dados bancários. Análise e estorno em até 5 dias úteis.
+Tags: reembolso, nota fiscal, receita, procedimento, app
+
+## Por que subsídio pode ser invalidado
+Nome do paciente ≠ nome do solicitante. Receita rasurada ou vencida. Medicamento fora da lista da empresa. Nota fiscal com mais de 30 dias.
+Tags: subsídio, invalidação, receita, nota fiscal, problemas
+
+## Desbloquear usuário bloqueado por NF
+No app > "Extrato" > selecionar pendência > "Enviar nota fiscal". Após validação, saldo é liberado. Caso o usuário não tenha colocado a nota fiscal e o subsídio esteja inválido, ele deverá pagar o valor gasto seguindo o mesmo processo.
+Tags: bloqueio, nota fiscal, desbloqueio, extrato, pagamento
+
+## Pagamento com Pix na farmácia física Medipay
+Selecionar opção "pagar com pix" no app. Adicionar receita médica. Após validação, comprar na farmácia física escolhida. Ler QR Code da farmácia usando o app da Medipreço. Valor é debitado automaticamente do saldo de subsídio e do desconto em folha, descontando o percentual referente de cada um.
+Tags: medipay, farmácia física, pix, qrcode, subsídio
+
+## Prazo máximo para solicitar reembolso
+Todas as empresas → 30 dias da compra. John Deere → até 90 dias.
+Tags: reembolso, prazo, john deere, solicitação, limite
+
+## Prazo para cair valor do reembolso aprovado
+Todas as empresas → até 5 dias úteis. Volkswagen → até 30 dias (depende da validação médica deles).
+Tags: reembolso, prazo, pagamento, volkswagen, validação
+
+## Por que usuário pode ser bloqueado no subsídio
+Não anexou NF após compra via Medipay. Comprou um item não autorizado previamente ou que não está na lista de cobertura.
+Tags: bloqueio, subsídio, nota fiscal, item não autorizado, restrição
+
+## Verificar pendências do subsídio
+No portal (visão administrativa) → Gestão do benefício → Validação do benefício → buscar pelo CPF e filtrar todo período.
+Tags: subsídio, pendências, validação, portal, gestão
+
+## Verificar se medicamento está na lista de cobertura
+Pesquisar no app: se aparecer com tag "subsidiado", está coberto. Se não aparecer, conferir lista da empresa no portal, seguindo o passo: gestão do benefício → cobertura → listas.
+Tags: cobertura, subsidiado, lista, medicamento, app
+
+## Ver percentual de subsídio
+No app → item com etiqueta azul "subsidiado" → mostra o % de cobertura (padrão para todos os itens da lista).
+Tags: subsídio, percentual, cobertura, etiqueta, benefício
+
+## Subsídio vale para manipulados
+Não. Só podem ser comprados normalmente, sem subsídio, ou, no caso da John Deere via reembolso.
+Tags: manipulado, subsídio, john deere, restrição, exceção
+
+## O que é o Medipay
+Carteira digital de desconto em folha, usada para pagar qualquer item (não só medicamentos), conforme regra da empresa.
+Tags: medipay, carteira digital, desconto folha, definição, benefício
+
+## Subsídio invalidado no Medipay
+Cliente usou saldo em item não autorizado. O app gera pendência e o cliente deve pagar valor via PIX.
+Tags: medipay, subsídio invalidado, pendência, pix, pagamento
+
+## Quando saldo de subsídio é renovado
+Todo dia 01 de cada mês.
+Tags: subsídio, renovação, mensal, dia 01, saldo
+
+## Quando desconto em folha é renovado
+Varia por empresa. Conferir no portal: Administração → Empresas → Configurações → "Dia de fechamento da fatura".
+Tags: desconto folha, renovação, fatura, empresa, configuração
+
+## 4. LOCKERS
+
+## O que é o Locker
+Armário inteligente para retirada de pedidos. Cliente recebe QR Code ou código de retirada e a porta é única por usuário.
+Tags: locker, armário, definição, qrcode, retirada
+
+## Cadastrar locker como endereço
+No app > Perfil → Novo Endereço → Selecionar Locker disponível.
+Tags: locker, cadastro, endereço, app, perfil
+
+## Dependentes podem usar Locker
+Não, apenas titulares.
+Tags: locker, dependente, titular, restrição, acesso
+
+## Cliente não vê opção de locker
+Verificar se empresa tem locker ativo. Se sim, acessar a conta do cliente e checar ou pedir um print da tela onde não aparece o locker. Se não aparecer → escalar para Tech.
+Tags: locker, não aparece, tech, problema, escalação
+
+## Como retirar pedido do Locker
+App → Pedidos → status "Pedido no Locker" → apontar qr code pro locker na parte indicada ou com o código em mãos → digitar no locker → retirar.
+Tags: locker, retirada, procedimento, qrcode, código
+
+## Status não mudou para Locker
+Se o código estiver no portal na parte de "ações locker" dentro do pedido → atualizar status e passar código ao cliente. Se não tiver → contatar parceiro "clique e retire".
+Tags: locker, status, problema, código, parceiro
+
+## 5. RECEITAS E VALIDAÇÕES
+
+## Dados que tornam receita válida
+Médico (nome, CRM, assinatura válida), paciente (nome/endereço), medicamento (DCB, dosagem, posologia), data de emissão.
+Tags: receita, validação, dados, anvisa, requisitos
+
+## Receita digital precisa ser impressa
+Não, é validada no sistema pelo QR Code e assinatura digital.
+Tags: receita digital, qrcode, assinatura, impressão, validação
+
+## Alterar endereço após pedido confirmado
+Não. Necessário cancelar e refazer o pedido com o endereço correto.
+Tags: endereço, alteração, cancelamento, restrição, procedimento
+
+## Alterar itens após confirmação
+Não. Necessário cancelar e refazer o pedido com os itens corretos.
+Tags: itens, alteração, cancelamento, restrição, procedimento
+
+## Como lidar com produtos com avaria
+Opções: 1) Troca, 2) Devolução + estorno, 3) Voucher de desculpas (se cliente ficar com item).
+Tags: avaria, produto danificado, troca, estorno, voucher
+
+## 6. ATENDIMENTO TALLOS
+
+## Ver conversas pendentes na Tallos
+No ícone de "pessoa" → fila de espera. Ali estão todas as conversas pendentes.
+Tags: tallos, fila espera, pendentes, atendimento, conversas
+
+## Visualizar mensagem sem iniciar atendimento
+Sim, em "Visualizar mensagens". Mas cuidado: se demorar a responder, o cliente pode se sentir ignorado.
+Tags: tallos, visualizar, mensagem, atendimento, cuidado
+
+## Ver atendimentos em andamento
+Em "Meus Atendimentos".
+Tags: tallos, atendimentos, andamento, meus atendimentos, status
+
+## Ver atendimentos de outros operadores
+Em "Operadores" você conseguirá ver todos os atendimentos em aberto.
+Tags: tallos, operadores, atendimentos, visualização, equipe
+
+## Cadastrar cliente manualmente na Tallos
+"Contatos e mensagens" → "Contato" → "Informações pessoais". Inserir telefone (formato 55+DDD+número) e nome. Marcar a opção de permissão WhatsApp. Clicar em "Registrar".
+Tags: tallos, cadastro, cliente, whatsapp, manual
+
+## Iniciar conversa com cliente cadastrado
+Buscar cliente pelo nome ou telefone em "Contatos e mensagens" → "Contato". Clicar no balão de mensagem → iniciar → selecionar setor → enviar template.
+Tags: tallos, iniciar, conversa, template, procedimento
+
+## Quando atendimento é considerado iniciado
+Apenas após o cliente responder.
+Tags: tallos, atendimento, início, resposta, status
+
+## Finalizar atendimento
+Antes de encerrar, colocar etiquetas (empresa + OL responsável ou "sem OL") e depois tabular (resumo do motivo). Para finalizar selecione "encerrar" no canto superior esquerdo.
+Tags: tallos, finalizar, encerrar, etiquetas, tabulação
+
+## Criar etiqueta na Tallos
+Menu lateral → "Contatos e Mensagens" → "Etiquetas" → preencher nome e cor de acordo com o padrão interno e salvar.
+Tags: tallos, etiqueta, criar, organização, padrão
+
+## Significado das cores das etiquetas
+Azul = Empresas parceiras. Verde = Serviços em parceria com a Medipreço. Vermelho = OLs parceiras e relacionados.
+Tags: tallos, etiquetas, cores, padrão, organização
+
+## Para que servem tabulações
+Para resumir atendimentos e quantificar demandas. Sempre selecionar uma tabulação ao encerrar.
+Tags: tallos, tabulação, resumo, quantificação, relatório
+
+## 7. TROCAS E DEVOLUÇÕES
+
+## Troca de pedido entregue errado
+Locker: cliente deposita item no locker após abertura de pedido tarefa. Endereço: combinar retirada com entregador ou portaria. Correios: solicitar etiqueta reversa ao parceiro para que o cliente vá até a agência enviar o pedido.
+Tags: troca, pedido errado, locker, correios, procedimento
+
+## Quando cliente pode pedir devolução
+Até 7 dias após recebimento, conforme Código de Defesa do Consumidor.
+Tags: devolução, prazo, cdc, direito, 7 dias
+
+## Quando não aceitamos devolução
+Fora do prazo de 7 dias, produtos violados, sem acessórios, usados ou sem qualidade adequada.
+Tags: devolução, recusa, restrições, prazo, condições
+
+## Medicamentos termolábeis podem ser devolvidos
+Apenas no ato do recebimento. Após isso, não aceitamos devolução.
+Tags: termolábil, devolução, refrigerado, restrição, recebimento
+
+## Troca de pedido via Correios
+Solicitar etiqueta reversa ao parceiro. Cliente posta em agência dos Correios, sem custo.
+Tags: correios, troca, etiqueta reversa, sem custo, logística
+
+## Produto com avaria procedimento
+Trocar item. Estornar valor ao cliente. Se cliente quiser ficar com o item, gerar voucher de desculpas (sem estorno total).
+Tags: avaria, produto danificado, troca, estorno, voucher
+
+## Criar pedido tarefa no portal
+Portal → Processar Pedidos → localizar pedido. Ações do pedido → "Criar Tarefa". Escolher motivo, tipo de entrega e prazo. Descrever motivo → parceiro é notificado. Selecionar produtos → confirmar.
+Tags: pedido tarefa, portal, troca, logística, parceiro
+
+## 8. APP E TECH
+
+## Quando usar processo de resetar senha
+Quando o cliente esqueceu a senha. Quando há problema de login. Lembrando que a nova senha precisa ser enviada via e-mail corporativo ao cliente.
+Tags: senha, reset, login, e-mail, procedimento
+
+## Resetar senha pelo portal admin
+Portal → Administração → Usuários. Buscar cliente pelo e-mail. Editar usuário → "Resetar senha para 123456". Salvar.
+Tags: senha, reset, portal, admin, 123456
+
+## Cliente resetar senha sozinho
+App → tela de login → "Recupere sua senha". Inserir e-mail. Receber senha provisória por e-mail. Fazer login → editar conta → alterar senha.
+Tags: senha, recuperar, app, autoatendimento, provisória
+
+## Dados coletar em problema no app
+E-mail ou CPF do usuário. Sistema operacional (iOS ou Android). Versão do aplicativo (perfil > fim da página). Passos feitos até o erro. Print/tela do erro.
+Tags: app, problema, dados, debug, tech
+
+## Cadastrar novo item EAN no portal
+Deve ser enviado para o Alex. O CX só pode editar nome, dosagem e informações básicas.
+Tags: ean, cadastro, produto, alex, tech
+
+## Alterar cadastro de item existente
+Portal → Produtos → Lista de produtos. Buscar EAN. Editar nome/miligramagem/detalhes. Salvar.
+Tags: produto, editar, ean, portal, alteração
+
+## Verificar se OL tem item em estoque
+Portal (admin) → Produtos → Consultar estoque. Colar EAN e selecionar OL. Conferir quantidade em estoque.
+Tags: estoque, ol, ean, consulta, disponibilidade
+
+## Encontrar EAN de medicamento
+Pesquisar no site consultaremedios.com.br pelo nome, quantidade e dosagem.
+Tags: ean, medicamento, consulta, site, código
+
+## Cliente ver comprovante no app
+App → Pedidos → Finalizados → Detalhes do pedido → Comprovante.
+Tags: comprovante, nota fiscal, app, pedidos, documento
+
+## Onde ver opção de parcelamento
+No carrinho, ao escolher pagamento por cartão. Valor mínimo de parcela = R$10 (cada parcela ≥ R$5).
+Tags: parcelamento, cartão, carrinho, valor mínimo, pagamento
+
+## Parcelar usando desconto em folha
+Não. Parcelamento só é possível com cartão de crédito.
+Tags: parcelamento, desconto folha, restrição, cartão, limitação
+
+## 9. REGRAS ESPECÍFICAS EMPRESAS
+
+## John Deere manipulados
+Sim, via reembolso no app, conforme lista de fórmulas liberadas.
+Tags: john deere, manipulado, reembolso, subsídio, lista
+
+## John Deere prazo reembolso
+Até 90 dias após a compra.
+Tags: john deere, reembolso, prazo, 90 dias, exceção
+
+## Volkswagen prazo reembolso
+Até 30 dias, pois depende da validação médica deles.
+Tags: volkswagen, reembolso, prazo, validação, 30 dias
+
+## Abertta desconto em folha
+Sim, mas apenas para medicamentos. Para outros itens, usar cartão ou PIX.
+Tags: abertta, desconto folha, medicamentos, restrição, pagamento
+
+## 10. PETLOVE
+
+## Cancelar plano Petlove pelo app
+App → MediClube → "Planos Ativos" → cancelar.
+Tags: petlove, cancelamento, medipet, app, plano
+
+## Cliente não recebeu informações Petlove
+Orientar a acessar o Espaço do Cliente: https://plano-de-saude.petlove.com.br/. Login = e-mail cadastrado.
+Tags: petlove, ativação, espaço cliente, acesso, informações
+
+## 11. SITUAÇÕES FREQUENTES ATENDIMENTO
+
+## Confirmar endereço com cliente
+Enviar mensagem: "Olá, gostaria de confirmar o endereço para entrega de seu pedido por favor :)"
+Tags: endereço, confirmação, mensagem, padrão, atendimento
+
+## Alterar endereço após pedido feito
+Não. É necessário cancelar o pedido e refazer com o endereço correto.
+Tags: endereço, alteração, cancelamento, restrição, procedimento
+
+## Alterar itens de pedido confirmado
+Não. É necessário cancelar e refazer o pedido com os itens corretos.
+Tags: itens, alteração, cancelamento, restrição, procedimento
+
+## Cliente reclama de demora validação subsídio
+Informar que o processo leva até 1h, já solicitar validação ao time e garantir retorno em instantes.
+Tags: subsídio, validação, demora, prazo, resposta padrão
+
+## Cliente reclama de demora validação receita
+Mesmo processo do subsídio: validar em até 1h e informar cliente que já foi solicitado ao time.
+Tags: receita, validação, demora, prazo, resposta padrão
+
+## Cliente não encontra item no app
+Perguntar qual item e quantidade. Verificar possibilidade de encomenda.
+Tags: item, não encontra, encomenda, disponibilidade, app
+
+## Verificar se item aparece no estoque mas não no app
+Confirmar com parceiro se item foi cadastrado recentemente. Se não aparecer, escalar para time de produto com EAN e parceiro.
+Tags: item, estoque, app, produto, escalação
+
+## Item indisponível após confirmação
+Informar cliente, cancelar ou tentar encomenda com parceiro.
+Tags: item, indisponível, cancelamento, encomenda, negociação
+
+## Responder em alta demanda de atendimentos
+"Olá, as demandas de atendimento estão muito altas no momento. Peço compreensão e em breve sua demanda será atendida."
+Tags: alta demanda, resposta padrão, atendimento, mensagem, fila
+
+## Responder pedido atrasado
+"Olá, vou verificar o que houve com a entrega e solicitar novo prazo. Te retorno assim que tiver mais informações. Providenciarei que seu pedido seja entregue o quanto antes."
+Tags: atraso, resposta padrão, entrega, mensagem, atendimento
+
+## Responder problema receita inválida
+"Olá, vou verificar o motivo de invalidação da sua receita no portal e retorno com os esclarecimentos."
+Tags: receita, invalidação, resposta padrão, mensagem, atendimento
+
+## 12. REGRAS DE SUBSÍDIO POR EMPRESA
+
+## Abertta Saúde Regra 1 2880
+Podem ser comprados, nas farmácias credenciadas, produtos, reconhecidos pela ANVISA como medicamentos, para pagamento através de desconto em folha. Além do desconto do Parceiro Prestador de Serviço, será concedido subsídio de 50% para medicamentos constantes na lista referencial ABERTTA SAÚDE. Desconto em Folha: SIM. Reembolso: 50%. Subsídio: R$1.000. Lista: ANVISA.
+Tags: abertta, regra 2880, desconto folha, subsídio, 50%, r$1000
+
+## Abertta Saúde Regra 2 2452
+Podem ser comprados, nas farmácias credenciadas, produtos, reconhecidos pela ANVISA como medicamentos, para pagamento à vista. Desconto em Folha: NÃO. Reembolso: 60%. Subsídio: R$2.500. Lista: ANVISA.
+Tags: abertta, regra 2452, vista, subsídio, 60%, r$2500
+
+## Abertta Saúde Regra 3 2448
+Podem ser comprados, nas farmácias credenciadas, produtos, reconhecidos pela ANVISA como medicamentos, para pagamento através de desconto em folha. Além do desconto do Parceiro Prestador de Serviço, será concedido subsídio de 50% para medicamentos constantes na lista referencial ABERTTA SAÚDE. Desconto em Folha: NÃO. Reembolso: 50%. Subsídio: R$1.000. Lista: ANVISA.
+Tags: abertta, regra 2448, subsídio, 50%, r$1000
+
+## Abertta Saúde Regra 4 2449
+Podem ser comprados, nas farmácias credenciadas, produtos reconhecidos pela ANVISA como medicamentos, para pagamento de 40% é pago à vista e o restante é subsidiado pela ABERTTA SAÚDE. Medicamentos da lista referencial Abertta Saúde tem subsídio de 100%. Desconto em Folha: NÃO. Reembolso: 60%. Subsídio: R$2500. Lista: ANVISA e ABERTTA.
+Tags: abertta, regra 2449, 40% vista, 100% lista, r$2500
+
+## Abertta Saúde Regra 5 2883
+Podem ser comprados, nas farmácias credenciadas, produtos, reconhecidos pela ANVISA como medicamentos, para pagamento à vista após 6 meses de afastamento. Além do desconto do Parceiro Prestador de Serviço, será concedido subsídio de 50% para medicamentos constantes na lista ABERTTA SAÚDE. Desconto em Folha: NÃO. Reembolso: 50%. Subsídio: R$1.000. Lista: ANVISA e ABERTTA.
+Tags: abertta, regra 2883, afastamento, 6 meses, 50%, r$1000
+
+## Abertta Saúde Regra 6 2451
+Podem ser comprados, nas farmácias credenciadas, produtos, reconhecidos pela ANVISA como medicamentos, para pagamento através de desconto em folha. 100% Subsídio Empresa para qualquer medicamento. Autorizado manipulado. Desconto em Folha: NÃO. Reembolso: 100%. Subsídio: R$1.000. Lista: ANVISA e ABERTTA.
+Tags: abertta, regra 2451, 100% subsídio, manipulado, r$1000
+
+## Abertta Saúde Regra 7 2450
+Podem ser comprados, nas farmácias credenciadas, produtos reconhecidos pela ANVISA como medicamentos, para pagamento de 40% é pago à vista e o restante é subsidiado pela Empresa. Medicamentos da lista referencial Abertta Saúde tem subsídio de 100%. Desconto em Folha: NÃO. Reembolso: 60%. Subsídio: R$1.000. Lista: ANVISA e ABERTTA.
+Tags: abertta, regra 2450, 40% vista, 100% lista, r$1000
+
+## Abertta Saúde Regra 8 2884
+Podem ser comprados, nas farmácias credenciadas, produtos reconhecidos pela ANVISA como medicamentos, para pagamento de 40% é pago à vista e o restante é subsidiado pela Abertta Saúde. 100% subsídio para os medicamentos da Lista Referencial ABERTTA. Não há trava de quantidade para nenhum medicamento. Desconto em Folha: NÃO. Reembolso: 60%. Subsídio: R$1.000. Lista: ANVISA e ABERTTA.
+Tags: abertta, regra 2884, 40% vista, sem trava, r$1000
+
+## JCB subsídio
+Desconto em Folha: NÃO. Reembolso: 30%. Subsídio: R$150,00. Lista: ANVISA.
+Tags: jcb, subsídio, 30%, r$150
+
+## APP Rede Saúde subsídio
+Desconto em Folha: NÃO. Reembolso: 100%. Subsídio: R$150,00. Lista: ANVISA.
+Tags: app rede saúde, subsídio, 100%, r$150
+
+## Danone subsídio
+Desconto em Folha: SIM. Reembolso: 100%. Subsídio: R$200,00. Lista: ANVISA, VITAMINAS + DERMOCOSMÉTICOS CLASSE A.
+Tags: danone, desconto folha, 100%, r$200, vitaminas
+
+## Fazenda Solana Hypera Pharma subsídio
+Desconto em Folha: NÃO. Reembolso: 100%. Subsídio: R$600,00. Lista: Hypera, Pharmapass.
+Tags: hypera pharma, fazenda solana, 100%, r$600
+
+## Aché Profuse subsídio
+Desconto em Folha: NÃO. Reembolso: 100% somente medicamentos ACHÉ. Subsídio: R$5000,00. Lista: Profuse.
+Tags: aché, profuse, 100%, r$5000, medicamentos aché
+
+## John Deere Aprendiz
+Desconto em Folha: SIM. Limite Desconto em Folha: R$115. Reembolso: 40%. Subsídio: R$46,00. Lista: ANVISA / Lista Especial de Cobertura / Manipulados JD.
+Tags: john deere, aprendiz, desconto folha, 40%, r$46, manipulados
+
+## John Deere Básico
+Desconto em Folha: SIM. Limite Desconto em Folha: R$230,00. Reembolso: 40%. Subsídio: R$92,00. Lista: ANVISA / Lista Especial de Cobertura JD / Manipulados JD.
+Tags: john deere, básico, desconto folha, 40%, r$92, manipulados
+
+## John Deere Gerentes
+Desconto em Folha: SIM. Limite Desconto em Folha: R$600,00. Reembolso: 40%. Subsídio: R$240,00. Lista: ANVISA / Lista Especial de Cobertura JD / Manipulados JD.
+Tags: john deere, gerentes, desconto folha, 40%, r$240, manipulados
+
+## John Deere Diretoria
+Desconto em Folha: SIM. Limite Desconto em Folha: R$900,00. Reembolso: 40%. Subsídio: R$360,00. Lista: ANVISA / Lista Especial de Cobertura JD / Manipulados JD.
+Tags: john deere, diretoria, desconto folha, 40%, r$360, manipulados
+
+## John Deere Aprendiz Afastados
+Desconto em Folha: NÃO. Limite Desconto em Folha: R$0,00. Reembolso: 40%. Subsídio: R$46,00. Lista: ANVISA / Lista Especial de Cobertura JD / Manipulados JD.
+Tags: john deere, aprendiz afastados, 40%, r$46, manipulados
+
+## John Deere Básico Afastados
+Desconto em Folha: NÃO. Limite Desconto em Folha: R$0,00. Reembolso: 40%. Subsídio: R$92,00. Lista: ANVISA / Lista Especial de Cobertura JD / Manipulados JD.
+Tags: john deere, básico afastados, 40%, r$92, manipulados
+
+## John Deere Gerentes Afastados
+Desconto em Folha: NÃO. Limite Desconto em Folha: R$0,00. Reembolso: 40%. Subsídio: R$240,00. Lista: ANVISA / Lista Especial de Cobertura JD / Manipulados JD.
+Tags: john deere, gerentes afastados, 40%, r$240, manipulados
+
+## John Deere Diretoria Afastados
+Desconto em Folha: NÃO. Limite Desconto em Folha: R$0,00. Reembolso: 40%. Subsídio: R$360,00. Lista: ANVISA / Lista Especial de Cobertura JD / Manipulados JD.
+Tags: john deere, diretoria afastados, 40%, r$360, manipulados
+
+## John Deere Afastados CQ Horizontina
+Desconto em Folha: NÃO. Limite Desconto em Folha: R$0,00. Reembolso: 40%. Subsídio: R$108,00. Lista: ANVISA / Lista Especial de Cobertura JD / Manipulados JD.
+Tags: john deere, horizontina, afastados cq, 40%, r$108, manipulados
+
+## Idun Cobertura 1
+Desconto em Folha: NÃO. Limite Desconto em Folha: R$0,00. Reembolso: 100%. Subsídio: R$100,00. Lista: ANVISA.
+Tags: idun, cobertura 1, 100%, r$100
+
+## Idun Cobertura 2
+Desconto em Folha: NÃO. Limite Desconto em Folha: R$0,00. Reembolso: 100%. Subsídio: R$50,00. Lista: ANVISA.
+Tags: idun, cobertura 2, 100%, r$50
+
+## Disney Gestantes
+Desconto em Folha: NÃO. Limite Desconto em Folha: R$0,00. Reembolso: 100%. Subsídio: R$600,00. Lista: ANVISA / Vitaminas e dermocosméticos B.
+Tags: disney, gestantes, 100%, r$600, vitaminas
+
+## Disney Geral
+Desconto em Folha: NÃO. Limite Desconto em Folha: R$0,00. Reembolso: 50%. Subsídio: R$300,00. Lista: ANVISA / Vitaminas e dermocosméticos B.
+Tags: disney, geral, 50%, r$300, vitaminas
+
+## Doc 24
+Desconto em Folha: SIM. Limite Desconto em Folha: R$100,00. Reembolso: 100% até o limite de R$100,00. Subsídio: R$0,00. Lista: ANVISA.
+Tags: doc 24, desconto folha, 100%, r$100, sem subsídio
+
+## Traton Executivos
+Desconto em Folha: NÃO. Limite Desconto em Folha: R$0,00. Reembolso: 100%. Subsídio: R$10.000,00. Lista: ANVISA.
+Tags: traton, executivos, 100%, r$10000
+
+## Swile Gestantes
+Desconto em Folha: NÃO. Limite Desconto em Folha: R$0,00. Reembolso: 100%. Subsídio: R$300,00. Lista: ANVISA / Vitaminas e dermocosméticos.
+Tags: swile, gestantes, 100%, r$300, vitaminas
+
+## Swile Geral
+Desconto em Folha: NÃO. Limite Desconto em Folha: R$0,00. Reembolso: 100%. Subsídio: R$200,00. Lista: ANVISA.
+Tags: swile, geral, 100%, r$200
+
+## Pulse Geral
+Desconto em Folha: NÃO. Limite Desconto em Folha: R$15,00. Reembolso: 0%. Subsídio: R$0,00. Lista: ANVISA.
+Tags: pulse, geral, sem reembolso, r$15, sem subsídio
+
+## Topmed Geral
+Desconto em Folha: SIM. Limite Desconto em Folha: R$100,00. Reembolso: 100%. Subsídio: R$100,00. Lista: ANVISA.
+Tags: topmed, geral, desconto folha, 100%, r$100
+
+## Volkswagen Executivos WVCO
+Desconto em Folha: NÃO. Limite Desconto em Folha: R$0,00. Reembolso: 100%. Subsídio: ILIMITADO. Lista: ANVISA / LISTA DE ALTO CUSTO WVCO.
+Tags: volkswagen, executivos, 100%, ilimitado, alto custo
+
+## Aché Laboratórios G1
+Desconto em Folha: NÃO. Limite Desconto em Folha: R$0,00. Reembolso: 80%. Subsídio: R$1.713,00. Lista: ANVISA.
+Tags: aché laboratórios, g1, 80%, r$1713
+
+## Aché Laboratórios G2
+Desconto em Folha: NÃO. Limite Desconto em Folha: R$0,00. Reembolso: 50%. Subsídio: R$2.489,10. Lista: ANVISA.
+Tags: aché laboratórios, g2, 50%, r$2489
+
+## Aché Laboratórios G3
+Desconto em Folha: NÃO. Limite Desconto em Folha: R$0,00. Reembolso: 30%. Subsídio: R$3.137,73. Lista: ANVISA.
+Tags: aché laboratórios, g3, 30%, r$3137
+
+## Aché Laboratórios G4
+Desconto em Folha: NÃO. Limite Desconto em Folha: R$0,00. Reembolso: 30%. Subsídio: R$3.137,73. Lista: ANVISA.
+Tags: aché laboratórios, g4, 30%, r$3137
+
+## Leroy Merlin
+Desconto em Folha: NÃO. Limite Desconto em Folha: R$0,00. Reembolso: 50%. Subsídio: R$50,00. Lista: ANVISA.
+Tags: leroy merlin, 50%, r$50
+
+## Engecorps
+Desconto em Folha: NÃO. Limite Desconto em Folha: R$0,00. Reembolso: 60%. Subsídio: R$250,00. Lista: ANVISA.
+Tags: engecorps, 60%, r$250
+
+## CPFL
+Desconto em Folha: NÃO. Limite Desconto em Folha: R$0,00. Reembolso: 100%. Subsídio: R$10.000,00. Lista: ANVISA.
+Tags: cpfl, 100%, r$10000

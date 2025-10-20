@@ -1,0 +1,42 @@
+{
+  "name": "medipreco-chatbot",
+  "version": "1.0.0",
+  "description": "Agente conversacional com IA para atendimento da Medipreço",
+  "private": true,
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-scripts": "5.0.1",
+    "axios": "^1.4.0"
+  },
+  "scripts": {
+    "dev": "concurrently --names \"SERVER,CLIENT\" --prefix-colors \"blue,green\" \"cd server && npm run dev\" \"react-scripts start\"",
+    "start": "npm run dev",
+    "build": "react-scripts build",
+    "train": "cd server && npm run train",
+    "setup": "npm install && cd server && npm install && cd ..",
+    "server": "cd server && npm run dev",
+    "client": "react-scripts start"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}

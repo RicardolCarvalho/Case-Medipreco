@@ -1,0 +1,7 @@
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(135deg, #00bcd4 0%, #00a5a5 100%);
+  padding-top: 0rem;
+}
