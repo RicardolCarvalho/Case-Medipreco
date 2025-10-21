@@ -23,11 +23,6 @@ class AIService {
         return this.offlineResponse(message);
       }
       
-      // Se for erro de timeout
-      if (error.code === 'ECONNABORTED') {
-        return 'Desculpe, o processamento está demorando mais que o esperado 😔 Por favor, tente novamente com uma pergunta mais simples ou entre em contato conosco.';
-      }
-      
       // Se for erro de timeout ou do servidor
       if (error.response) {
         console.error('Resposta do servidor:', error.response.data);

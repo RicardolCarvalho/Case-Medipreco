@@ -55,7 +55,7 @@ app.post('/api/chat', async (req, res) => {
     });
 
   } catch (error) {
-    console.error('❌ Erro no endpoint /api/chat:', error);
+    console.error('Erro no endpoint /api/chat:', error);
     res.status(500).json({ 
       error: 'Erro ao processar mensagem',
       message: error.message 

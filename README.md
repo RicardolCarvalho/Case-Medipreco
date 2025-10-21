@@ -24,13 +24,13 @@ npm run dev
 
 **Acesse**: http://localhost:3000
 
-## 📋 Pré-requisitos
+## Pré-requisitos
 
 - Node.js 16+ instalado
 - Chave da API do Gemini (apenas para geração de texto, embeddings são locais)
 - Porta 3000 (frontend) e 3001 (backend) disponíveis
 
-## 🔑 Obter Chave do Gemini
+## Obter Chave do Gemini
 
 1. Acesse: https://aistudio.google.com/apikey
 2. Faça login com conta Google
