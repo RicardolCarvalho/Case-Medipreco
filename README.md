@@ -21,6 +21,16 @@ npm run train
 # 5. Rodar tudo (backend + frontend)
 npm run dev
 ```
+#### Ou, se preferir, rode separadamente:
+```bash
+# Caso queira rodar apenas o backend:
+cd server
+npm run dev
+
+# Caso queira rodar apenas o frontend:
+# Volte para a raiz do projeto
+npm run client
+```
 
 **Acesse**: http://localhost:3000
 
