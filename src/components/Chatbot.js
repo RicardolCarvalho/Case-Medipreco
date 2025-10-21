@@ -8,10 +8,16 @@ import './Chatbot.css';
 const Chatbot = () => {
   const [messages, setMessages] = useState([]);
   const [isLoading, setIsLoading] = useState(false);
+  const [prefillText, setPrefillText] = useState('');
   const messagesEndRef = useRef(null);
 
   const scrollToBottom = () => {
     messagesEndRef.current?.scrollIntoView({ behavior: 'smooth' });
+  };
+
+  const handleSelectQuestion = (question) => {
+    // set the prefill text which will be forwarded to ChatInput
+    setPrefillText(question);
   };
 
   useEffect(() => {
@@ -63,7 +69,7 @@ const Chatbot = () => {
         
         <div className="chatbot-messages">
           {messages.length === 0 ? (
-            <WelcomeMessage />
+            <WelcomeMessage onSelectQuestion={handleSelectQuestion} />
           ) : (
             messages.map((message) => (
               <Message key={message.id} message={message} />
@@ -84,7 +90,7 @@ const Chatbot = () => {
           <div ref={messagesEndRef} />
         </div>
         
-        <ChatInput onSendMessage={handleSendMessage} disabled={isLoading} />
+        <ChatInput onSendMessage={handleSendMessage} disabled={isLoading} prefillText={prefillText} />
       </div>
     </div>
   );

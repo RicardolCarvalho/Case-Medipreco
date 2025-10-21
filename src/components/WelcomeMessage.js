@@ -1,7 +1,7 @@
 import React from 'react';
 import './WelcomeMessage.css';
 
-const WelcomeMessage = () => {
+const WelcomeMessage = ({ onSelectQuestion }) => {
   const quickQuestions = [
     "Quais planos a Medipreço oferece?",
     "Em quais cidades vocês atuam?",
@@ -21,7 +21,12 @@ const WelcomeMessage = () => {
       <p className="welcome-questions-title">Perguntas frequentes:</p>
       <div className="welcome-questions">
         {quickQuestions.map((question, index) => (
-          <button key={index} className="welcome-question-btn">
+          <button
+            key={index}
+            className="welcome-question-btn"
+            onClick={() => onSelectQuestion && onSelectQuestion(question)}
+            type="button"
+          >
             {question}
           </button>
         ))}

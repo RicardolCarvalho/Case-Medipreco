@@ -1,7 +1,7 @@
 import React, { useState, useRef } from 'react';
 import './ChatInput.css';
 
-const ChatInput = ({ onSendMessage, disabled }) => {
+const ChatInput = ({ onSendMessage, disabled, prefillText }) => {
   const [message, setMessage] = useState('');
   const textareaRef = useRef(null);
 
@@ -32,6 +32,18 @@ const ChatInput = ({ onSendMessage, disabled }) => {
       textareaRef.current.style.height = Math.min(textareaRef.current.scrollHeight, 120) + 'px';
     }
   };
+
+  // update local message when prefillText changes
+  React.useEffect(() => {
+    if (prefillText && prefillText !== message) {
+      setMessage(prefillText);
+      if (textareaRef.current) {
+        textareaRef.current.focus();
+        textareaRef.current.style.height = 'auto';
+        textareaRef.current.style.height = Math.min(textareaRef.current.scrollHeight, 120) + 'px';
+      }
+    }
+  }, [prefillText]);
 
   return (
     <div className="chat-input-container">
