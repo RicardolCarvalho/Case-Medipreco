@@ -3,13 +3,25 @@ import axios from 'axios';
 class AIService {
   constructor() {
     this.apiUrl = process.env.REACT_APP_API_URL || 'http://localhost:3001/api';
+    this.sessionId = this.getOrCreateSessionId();
+  }
+
+  // Obtém ou cria um sessionId único por usuário
+  getOrCreateSessionId() {
+    let sessionId = localStorage.getItem('medipreco_session_id');
+    if (!sessionId) {
+      sessionId = `user_${Date.now()}_${Math.random().toString(36).substr(2, 9)}`;
+      localStorage.setItem('medipreco_session_id', sessionId);
+    }
+    return sessionId;
   }
 
   async sendMessage(message, context = []) {
     try {
       // Envia mensagem para o backend com Gemini (timeout de 30s)
       const response = await axios.post(`${this.apiUrl}/chat`, {
-        message
+        message,
+        sessionId: this.sessionId
       }, {
         timeout: 30000 // 30 segundos
       });
@@ -55,6 +67,20 @@ class AIService {
       content: msg.text
     }));
   }
+
+  // Limpa o histórico de conversa no backend
+  async clearHistory() {
+    try {
+      await axios.post(`${this.apiUrl}/clear-history`, {
+        sessionId: this.sessionId
+      });
+      return true;
+    } catch (error) {
+      console.error('Erro ao limpar histórico:', error);
+      return false;
+    }
+  }
 }
 
-export default new AIService();
+const aiService = new AIService();
+export default aiService;

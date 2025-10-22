@@ -12,10 +12,10 @@ class GeminiService {
     });
   }
 
-  async chat(message) {
+  async chat(message, sessionId = 'default') {
     try {
       if (ragService.isReady()) {
-        const ragResult = await ragService.query(message);
+        const ragResult = await ragService.query(message, sessionId);
         return ragResult.response;
       } else {
         return 'No momento ainda não tenho esse conhecimento 😔 Por isso, não consigo te ajudar com essa pergunta agora. Por favor, entre em contato com nosso suporte através do app ou tente novamente mais tarde!';

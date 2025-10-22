@@ -6,9 +6,16 @@ require('dotenv').config();
 
 const geminiService = require('./services/geminiService');
 const ragService = require('./services/ragService');
+const chatMemoryService = require('./services/chatMemoryService');
 
 const app = express();
 const PORT = process.env.PORT || 3001;
+
+// Helper para gerar sessionId baseado no IP
+function getSessionId(req) {
+  const ip = req.ip || req.connection.remoteAddress || 'unknown';
+  return req.body.sessionId || `session_${ip.replace(/[:.]/g, '_')}`;
+}
 
 // Middlewares
 app.use(helmet());
@@ -46,11 +53,15 @@ app.post('/api/chat', async (req, res) => {
       });
     }
 
-    // Gera resposta usando Gemini + RAG
-    const response = await geminiService.chat(message);
+    // Gera ou extrai sessionId
+    const sessionId = getSessionId(req);
+
+    // Gera resposta usando Gemini + RAG + Memória
+    const response = await geminiService.chat(message, sessionId);
 
     res.json({
       response,
+      sessionId,
       timestamp: new Date().toISOString()
     });
 
@@ -88,6 +99,25 @@ app.post('/api/search', async (req, res) => {
   }
 });
 
+// Rota para limpar histórico de conversa
+app.post('/api/clear-history', async (req, res) => {
+  try {
+    const sessionId = getSessionId(req);
+    await chatMemoryService.clearHistory(sessionId);
+    
+    res.json({
+      message: 'Histórico limpo com sucesso',
+      sessionId
+    });
+
+  } catch (error) {
+    console.error('Erro no endpoint /api/clear-history:', error);
+    res.status(500).json({ 
+      error: 'Erro ao limpar histórico' 
+    });
+  }
+});
+
 // Tratamento de erros global
 app.use((err, req, res, next) => {
   console.error('Erro não tratado:', err);
@@ -103,6 +133,9 @@ async function startServer() {
     // Inicializa o RAG Service
     await ragService.initialize();
     
+    // Inicializa o Chat Memory Service
+    await chatMemoryService.initialize();
+    
     if (ragService.isReady()) {
       console.log('RAG Service pronto!');
     } else {
@@ -113,6 +146,7 @@ async function startServer() {
     app.listen(PORT, () => {
       console.log(`Servidor rodando na porta ${PORT}`);
       console.log(`RAG Status: ${ragService.isReady() ? 'Ativo' : 'Inativo'}`);
+      console.log(`Pinecone Memory: ${chatMemoryService.initialized ? 'Ativo' : 'Inativo'}`);
     });
 
   } catch (error) {

@@ -3,6 +3,7 @@ import './WelcomeMessage.css';
 
 const WelcomeMessage = ({ onSelectQuestion }) => {
   const quickQuestions = [
+    "O que é a Medipreço?",
     "Quais planos a Medipreço oferece?",
     "Em quais cidades vocês atuam?",
     "Como faço para comprar com desconto?"
@@ -14,8 +15,7 @@ const WelcomeMessage = ({ onSelectQuestion }) => {
         Bem-vindo à Medipreço
       </h3>
       <p className="welcome-text">
-        Eu sou o assistente virtual da Medipreço! Estou aqui para te ajudar com tudo sobre nossos planos de medicamentos, 
-        telemedicina e clube de descontos. Pode perguntar à vontade! Como posso te ajudar hoje?
+        Eu sou o assistente virtual da Medipreço! Estou aqui para te ajudar. Como posso te ajudar hoje?
       </p>
       
       <p className="welcome-questions-title">Perguntas frequentes:</p>

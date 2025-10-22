@@ -16,6 +16,10 @@ Tags: planos, medi 45, medi 90, medi 180, medi 360, telemedicina, clube
 A Medipreço tem cobertura nacional em todo o Brasil. Você pode usar sua carteira digital online ou offline. Os usuários podem comprar medicamentos online pelo aplicativo ou em qualquer farmácia física do Brasil utilizando seu subsídio. A gente trabalha com farmácias parceiras espalhadas por todo o país, garantindo que você tenha acesso aos seus medicamentos onde estiver.
 Tags: cobertura, nacional, carteira digital, online, offline, brasil, farmácias
 
+## Quais canais de atendimento a Medipreço oferece?
+A Medipreço oferece atendimento através do e-mail comercial@medipreco.com.br
+Tags: atendimento, contato, suporte, comercial, email
+
 ## Como pesquisar produtos no aplicativo
 Logo na tela inicial do aplicativo, há uma barra de busca, onde você pode pesquisar o que deseja. Na parte inferior da tela do app, também é possível encontrar a opção de busca, retratada por uma lupa, que possui a mesma funcionalidade. Além disso, você pode acessar através do botão Comprar localizado no meio do app.
 Tags: busca, pesquisa, app, produtos, lupa, comprar
